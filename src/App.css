@@ -1,0 +1,140 @@
+/* Reset simple */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Fond de l'application */
+body {
+  background: linear-gradient(135deg, #4e73df, #1cc88a);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Carte principale */
+.app {
+  background: white;
+  width: 420px;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.app h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Zone ajout tâche */
+.add-task {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.add-task input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  outline: none;
+  transition: 0.2s;
+}
+
+.add-task input:focus {
+  border-color: #4e73df;
+}
+
+.add-task button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  background: #4e73df;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.add-task button:hover {
+  background: #2e59d9;
+}
+
+/* Boutons filtres */
+.filter {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.filter button {
+  flex: 1;
+  margin: 0 5px;
+  padding: 8px;
+  border-radius: 8px;
+  border: none;
+  background: #858796;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.filter button:hover {
+  background: #60616f;
+}
+
+/* Liste des tâches */
+.task {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #f8f9fc;
+  padding: 10px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  transition: 0.2s;
+}
+
+.task:hover {
+  transform: translateX(3px);
+}
+
+/* Texte tâche */
+.task span {
+  flex: 1;
+  margin-left: 10px;
+}
+
+.task.done span {
+  text-decoration: line-through;
+  color: gray;
+}
+
+/* Boutons tâche */
+.task button {
+  margin-left: 5px;
+  padding: 5px 8px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.edit-btn {
+  background: #f6c23e;
+  color: white;
+}
+
+.save-btn {
+  background: #1cc88a;
+  color: white;
+}
+
+.delete-btn {
+  background: #e74a3b;
+  color: white;
+}
